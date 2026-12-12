@@ -56,8 +56,8 @@ pytest
 Success rate depends on:
 - How many battles exist in ID range (404s)
 - How many have valid teams (6v6)
-- How many meet rating threshold (1400+)
-- How many have clear winner (no forfeits)
+- How many meet the rating threshold (`MIN_RATING` in `scrape_replays.py`, default 1000; both scrapers share it, and a missing rating counts as 1500)
+- How many have a clear winner (replays with no `|win|` line, e.g. no recorded winner, are skipped)
 
 Typical success rate: 10-30%
 
